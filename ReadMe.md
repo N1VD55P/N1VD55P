@@ -1,5 +1,71 @@
 ## 💫 About Me:
-### `navdeep@localhost:~$`<br><br>> "It works on my machine. Unfortunately, my machine is running CachyOS."<br><br>#### `$ whoami`<br><br>Hi, I'm Navdeep.<br><br>Computer Science student by day, terminal dweller by night.<br><br>- I use **Neovim**. Yes, I still use Neovim.<br>- Running **CachyOS** because apparently normal Linux wasn't complicated enough.<br>- Prefer the terminal over a GUI. Even when the GUI is objectively easier.<br>- Have spent more time configuring my development environment than actually developing.<br>- Believe `:wq` is a perfectly reasonable way to end a conversation.<br><br>#### `$ cat current_obsessions.txt`<br><br>- Linux internals (breaking things and calling it research).<br>- Systems programming and performance engineering.<br>- Cybersecurity (legally breaking things).<br>- Local LLMs (because apparently I need my own AI running locally).<br>- C++ (we have a complicated relationship).<br>- Neovim configuration (the project that never reaches v1.0).<br><br>#### `$ ps aux | grep productivity`<br><br>```text<br>PID    PROCESS                  STATUS<br>1001   nvim                     RUNNING<br>1002   zsh                      RUNNING<br>1003   configuring-dotfiles     RUNNING<br>1004   actually-coding          NOT FOUND<br>1005   debugging                RUNNING<br>1006   questioning-life         SLEEPING<br>```<br><br>#### `$ cat philosophy.md`<br><br>- If it can be automated, spend 6 hours automating it.<br>- If it works, don't touch it.<br>- If it breaks, blame the dependencies.<br>- If the dependencies work, blame the kernel.<br>- If everything works, update the system.<br><br>#### `$ neofetch`<br><br>```text<br>OS:       CachyOS Linux<br>Shell:    zsh<br>Terminal: WezTerm<br>Editor:   Neovim (btw)<br>WM/DE:    KDE Plasma<br>Mood:     Compiling...<br>```<br><br>#### `$ uptime`<br><br>Still running.<br><br>Occasional kernel panic. No known release date.<br><br>---<br><br>`[ BUILD ] [ BREAK ] [ DEBUG ] [ REPEAT ]`<br><br>*Made with Neovim, probably overengineered, and definitely not finished.*
+### `navdeep@localhost:~$`<br><br>> "It works on my machine. Unfortunately, my machine is running CachyOS."<br><br>#### `$ w# `navdeep@localhost:~$`
+
+> "It works on my machine. Unfortunately, my machine is running CachyOS."
+
+### `$ whoami`
+
+Hi, I'm Navdeep.
+
+Computer Science student by day, terminal dweller by night.
+
+- I use **Neovim**. Yes, I still use Neovim.
+- Running **CachyOS** because apparently normal Linux wasn't complicated enough.
+- Prefer the terminal over a GUI. Even when the GUI is objectively easier.
+- Have spent more time configuring my development environment than actually developing.
+- Believe `:wq` is a perfectly reasonable way to end a conversation.
+
+### `$ cat current_obsessions.txt`
+
+- Linux internals (breaking things and calling it research).
+- Systems programming and performance engineering.
+- Cybersecurity (legally breaking things).
+- Local LLMs (because apparently I need my own AI running locally).
+- C++ (we have a complicated relationship).
+- Neovim configuration (the project that never reaches v1.0).
+
+### `$ ps aux | grep productivity`
+
+```text
+PID    PROCESS                  STATUS
+1001   nvim                     RUNNING
+1002   zsh                      RUNNING
+1003   configuring-dotfiles     RUNNING
+1004   actually-coding          NOT FOUND
+1005   debugging                RUNNING
+1006   questioning-life         SLEEPING
+```
+
+### `$ cat philosophy.md`
+
+- If it can be automated, spend 6 hours automating it.
+- If it works, don't touch it.
+- If it breaks, blame the dependencies.
+- If the dependencies work, blame the kernel.
+- If everything works, update the system.
+
+### `$ neofetch`
+
+```text
+OS:       CachyOS Linux
+Shell:    zsh
+Terminal: WezTerm
+Editor:   Neovim (btw)
+WM/DE:    KDE Plasma
+Mood:     Compiling...
+```
+
+### `$ uptime`
+
+Still running.
+
+Occasional kernel panic. No known release date.
+
+---
+
+`[ BUILD ] [ BREAK ] [ DEBUG ] [ REPEAT ]`
+
+*Made with Neovim, probably overengineered, and definitely not finished.*
 
 
 ### 🌐 Socials:
