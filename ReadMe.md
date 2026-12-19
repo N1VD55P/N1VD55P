@@ -1,118 +1,105 @@
-<!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:3fb950&height=180&section=header&text=Navdeep&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Navdeep banner" width="100%">
+  <img src="assets/header.svg" alt="Navdeep. Computer Science student, Linux enthusiast, professional overthinker." width="100%">
 </p>
 
-<!-- Typing animation -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=3FB950&center=true&vCenter=true&width=620&lines=Hey%2C+I%27m+Navdeep+%F0%9F%91%8B;Computer+Science+Student;Linux+Enthusiast;Professional+Overthinker" alt="Typing animation">
-</p>
+<h3 align="center">I build, break, and debug systems to learn how they really work.</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/CachyOS-btw-3fb950?style=flat-square&logo=archlinux&logoColor=white" alt="CachyOS">
-  <img src="https://img.shields.io/badge/Neovim-btw-57A143?style=flat-square&logo=neovim&logoColor=white" alt="Neovim">
-  <img src="https://img.shields.io/badge/Status-Debugging-f778ba?style=flat-square" alt="Status">
+  <a href="#focus">Focus</a> &nbsp;·&nbsp;
+  <a href="#how-i-work">How I work</a> &nbsp;·&nbsp;
+  <a href="#stack">Stack</a> &nbsp;·&nbsp;
+  <a href="#activity">Activity</a> &nbsp;·&nbsp;
+  <a href="#contact">Contact</a>
 </p>
 
----
+<br>
 
-## 🖥️ whoami
+## Focus
+
+| Systems engineering | Cybersecurity | Performance and AI |
+| :--- | :--- | :--- |
+| How operating systems, memory, and processes work. Low-level code in C, C++, and Rust. | How systems fail, and how to defend them. | How to make code faster, and how to measure it. Practical AI. |
+
+<br>
+
+## How I work
+
+- **Linux first.** CachyOS is my daily driver. Yes, it is Arch-based.
+- **Neovim, zsh, and WezTerm.** The terminal must look good, even when the code does not work.
+- **Documentation over 3-hour tutorials.**
+- **Dotfiles with more commits than some real projects.**
+- **Every problem can be solved with enough debugging.** Eventually.
 
 ```text
-navdeep@cachyos
-───────────────
-OS       CachyOS (yes, Arch-based)
-Editor   Neovim
-Shell    zsh + WezTerm
-Role     Computer Science student
-Focus    Systems · Cybersecurity · Performance · AI
-Mood     Overthinking (stable)
-```
-
-## 💃 Dev dance break
-
-<p align="center">
-  <img src="default-dance.svg" alt="ASCII default dance" width="540">
-</p>
-
-## 🧠 A little about me
-
-- 🐧 Daily-driving **CachyOS**. Yes, I use an Arch-based distro.
-- ⌨️ Writing code in **Neovim**. (btw)
-- 🎨 Using `zsh` + `WezTerm` because the terminal needs to look cool even when the code does not work.
-- 🔧 My dotfiles have seen more development than some actual projects.
-- 📖 I prefer documentation over 3-hour YouTube tutorials.
-- 🐛 Firm believer that every problem can be solved with enough debugging. Eventually.
-
-## 📈 Current status
-
-```text
+Right now
+---------
 Coding       ███████░░░  70%
 Debugging    ██████████  100%
 Configuring  ██████████  100%
 Sleeping     command not found
 ```
 
-> *"It works on my machine."*
+> "It works on my machine."
 >
-> — The beginning of every deployment incident.
+> The beginning of every deployment incident.
 
-## 💻 Tech stack
+<br>
 
-| Area | Tools |
+## Stack
+
+| | |
 | :--- | :--- |
-| **Languages** | ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) |
-| **Cloud and hosting** | ![Azure](https://img.shields.io/badge/Azure-0072C6?style=flat-square&logo=microsoftazure&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-a08021?style=flat-square&logo=firebase&logoColor=ffcd34) |
-| **Dev environment** | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Arch](https://img.shields.io/badge/Arch-1793D1?style=flat-square&logo=archlinux&logoColor=white) ![Neovim](https://img.shields.io/badge/Neovim-57A143?style=flat-square&logo=neovim&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-121011?style=flat-square&logo=github&logoColor=white) |
-| **Design** | ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white) ![Adobe](https://img.shields.io/badge/Adobe-FF0000?style=flat-square&logo=adobe&logoColor=white) |
+| **Languages** | ![C](https://img.shields.io/badge/C-161b22?style=flat-square&logo=c&logoColor=3fb950) ![C++](https://img.shields.io/badge/C++-161b22?style=flat-square&logo=c%2B%2B&logoColor=3fb950) ![Rust](https://img.shields.io/badge/Rust-161b22?style=flat-square&logo=rust&logoColor=3fb950) ![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=3fb950) |
+| **Environment** | ![Linux](https://img.shields.io/badge/Linux-161b22?style=flat-square&logo=linux&logoColor=3fb950) ![Arch](https://img.shields.io/badge/Arch-161b22?style=flat-square&logo=archlinux&logoColor=3fb950) ![Neovim](https://img.shields.io/badge/Neovim-161b22?style=flat-square&logo=neovim&logoColor=3fb950) ![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=3fb950) ![GitHub](https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=3fb950) |
+| **Cloud** | ![Azure](https://img.shields.io/badge/Azure-161b22?style=flat-square&logo=microsoftazure&logoColor=3fb950) ![Oracle](https://img.shields.io/badge/Oracle-161b22?style=flat-square&logo=oracle&logoColor=3fb950) ![Vercel](https://img.shields.io/badge/Vercel-161b22?style=flat-square&logo=vercel&logoColor=3fb950) ![Firebase](https://img.shields.io/badge/Firebase-161b22?style=flat-square&logo=firebase&logoColor=3fb950) |
+| **Design** | ![Figma](https://img.shields.io/badge/Figma-161b22?style=flat-square&logo=figma&logoColor=3fb950) ![Canva](https://img.shields.io/badge/Canva-161b22?style=flat-square&logo=canva&logoColor=3fb950) ![Adobe](https://img.shields.io/badge/Adobe-161b22?style=flat-square&logo=adobe&logoColor=3fb950) |
 
-## 🚀 Currently exploring
+<br>
 
-- 🛡️ Cybersecurity
-- ⚙️ Systems engineering
-- ⚡ Performance optimization
-- 🤖 AI
+## Projects
+
+My best work is pinned on this profile page. Each pinned repository has a README with a goal, a build step, and a result.
 
 <!--
-Add your best projects here. Example:
+When you have projects, use this table instead of the text above:
 
-## 📌 Featured projects
-| Project | Description | Stack |
+| Project | What it does | Stack |
 | :--- | :--- | :--- |
-| [project-name](https://github.com/N1VD55P/project-name) | One line about the project | Rust |
+| [name](https://github.com/N1VD55P/name) | One clear sentence. | Rust |
 -->
 
-## 📊 GitHub stats
+<br>
+
+## Activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.shion.dev/api?username=N1VD55P&theme=radical&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub stats">
-  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=N1VD55P&theme=radical&hide_border=false&layout=compact" alt="Top languages">
+  <img height="165" src="https://github-readme-stats.shion.dev/api?username=N1VD55P&hide_border=false&include_all_commits=false&count_private=false&bg_color=0d1117&title_color=3fb950&text_color=c9d1d9&icon_color=3fb950&border_color=30363d" alt="GitHub stats">
+  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=N1VD55P&layout=compact&hide_border=false&bg_color=0d1117&title_color=3fb950&text_color=c9d1d9&border_color=30363d" alt="Top languages">
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=N1VD55P&theme=radical&hide_border=false" alt="GitHub streak">
+  <img src="https://streak-stats.demolab.com/?user=N1VD55P&background=0D1117&ring=3FB950&fire=3FB950&currStreakLabel=3FB950&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E&stroke=30363D&border=30363D" alt="GitHub streak">
 </p>
 
-## ✍️ Random dev quote
+<br>
+
+## Contact
+
+Open to talk about Linux setups, systems, security, and code feedback.
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random dev quote">
+  <a href="mailto:n1vdeepnain@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=3fb950" alt="Email"></a>
+  <a href="https://x.com/CoconutBoy01"><img src="https://img.shields.io/badge/X-161b22?style=for-the-badge&logo=x&logoColor=3fb950" alt="X"></a>
 </p>
 
-## 🌐 Find me here
+<br>
 
 <p align="center">
-  <a href="https://x.com/CoconutBoy01"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
-  <a href="mailto:n1vdeepnain@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="default-dance.svg" alt="ASCII default dance" width="540">
 </p>
 
-<p align="center"><b>BUILD · BREAK · DEBUG · REPEAT</b></p>
+<h3 align="center">BUILD · BREAK · DEBUG · REPEAT</h3>
 
 <p align="center">
   <a href="https://visitcount.itsvg.in"><img src="https://komarev.com/ghpvc/?username=N1VD55P&icon=0&color=0" alt="Profile views"></a>
-</p>
-
-<!-- Footer wave -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:3fb950&height=100&section=footer" alt="footer" width="100%">
 </p>
