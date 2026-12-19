@@ -1,13 +1,58 @@
-# 💫 About Me:
-# `navdeep@localhost:~$`<br><br>> "It works on my machine. Unfortunately, my machine is running CachyOS."<br><br>### `$ whoami`<br><br>Hi, I'm Navdeep.<br><br>Computer Science student by day, terminal dweller by night.<br><br>- I use **Neovim**. Yes, I still use Neovim.<br>- Running **CachyOS** because apparently normal Linux wasn't complicated enough.<br>- Prefer the terminal over a GUI. Even when the GUI is objectively easier.<br>- Have spent more time configuring my development environment than actually developing.<br>- Believe `:wq` is a perfectly reasonable way to end a conversation.<br><br>### `$ cat current_obsessions.txt`<br><br>- Linux internals (breaking things and calling it research).<br>- Systems programming and performance engineering.<br>- Cybersecurity (legally breaking things).<br>- Local LLMs (because apparently I need my own AI running locally).<br>- C++ (we have a complicated relationship).<br>- Neovim configuration (the project that never reaches v1.0).<br><br>### `$ ps aux | grep productivity`<br><br>```text<br>PID    PROCESS                  STATUS<br>1001   nvim                     RUNNING<br>1002   zsh                      RUNNING<br>1003   configuring-dotfiles     RUNNING<br>1004   actually-coding          NOT FOUND<br>1005   debugging                RUNNING<br>1006   questioning-life         SLEEPING<br>```<br><br>### `$ cat philosophy.md`<br><br>- If it can be automated, spend 6 hours automating it.<br>- If it works, don't touch it.<br>- If it breaks, blame the dependencies.<br>- If the dependencies work, blame the kernel.<br>- If everything works, update the system.<br><br>### `$ neofetch`<br><br>```text<br>OS:       CachyOS Linux<br>Shell:    zsh<br>Terminal: WezTerm<br>Editor:   Neovim (btw)<br>WM/DE:    KDE Plasma<br>Mood:     Compiling...<br>```<br><br>### `$ uptime`<br><br>Still running.<br><br>Occasional kernel panic. No known release date.<br><br>---<br><br>`[ BUILD ] [ BREAK ] [ DEBUG ] [ REPEAT ]`<br><br>*Made with Neovim, probably overengineered, and definitely not finished.*
+# Hey, I'm Navdeep 👋
+
+```text
+$ whoami
+Computer Science student | Linux enthusiast | Professional overthinker
+```
+
+Currently exploring systems engineering, cybersecurity, performance optimization and AI.
+
+### A little about me
+
+- Daily-driving **CachyOS**. Yes, I use an Arch-based distro.
+- Writing code in **Neovim**. (btw)
+- Using `zsh` + `WezTerm` because the terminal needs to look cool even when the code doesn't work.
+- My dotfiles have seen more development than some actual projects.
+- Prefer documentation over 3-hour YouTube tutorials.
+- Firm believer that every problem can be solved with enough debugging. Eventually.
+
+### Current interests
+
+`Linux` · `Systems Programming` · `Cybersecurity` · `C++` · `Performance Engineering` · `Local AI` · `Open Source`
+
+### My development environment
+
+| Category | Tools |
+| --- | --- |
+| OS | CachyOS |
+| Editor | Neovim (btw) |
+| Shell | zsh |
+| Terminal | WezTerm |
+| Languages | C++, Python, Dart |
+| AI | Ollama, ChromaDB |
+
+### Current status
+
+```text
+Coding       ███████░░░  70%
+Debugging    ██████████  100%
+Configuring  ██████████  100%
+Sleeping     command not found
+```
+
+> "It works on my machine."
+>
+> — The beginning of every deployment incident.
+
+**BUILD · BREAK · DEBUG · REPEAT**
 
 
 ## 🌐 Socials:
 [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/CoconutBoy01) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:n1vdeepnain@gmail.com) 
 
-# 💻 Tech Stack:
+## 💻 Tech Stack:
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-# 📊 GitHub Stats:
+## 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=N1VD55P&theme=radical&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=N1VD55P&theme=radical&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=N1VD55P&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
