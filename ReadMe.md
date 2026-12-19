@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Navdeep. Computer Science student, Linux enthusiast, professional overthinker." width="100%">
+  <img src="header.svg" alt="Navdeep. Computer Science student, Linux enthusiast, professional overthinker." width="100%">
 </p>
 
 <h3 align="center">I build, break, and debug systems to learn how they really work.</h3>
