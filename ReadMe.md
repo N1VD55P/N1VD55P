@@ -16,10 +16,6 @@ Currently exploring systems engineering, cybersecurity, performance optimization
 - Prefer documentation over 3-hour YouTube tutorials.
 - Firm believer that every problem can be solved with enough debugging. Eventually.
 
-### Current interests
-
-`Linux` · `Systems Programming` · `Cybersecurity` · `C++` · `Performance Engineering` · `Local AI` · `Open Source`
-
 
 ### Current status
 
