@@ -90,6 +90,7 @@ Open to talk about Linux setups, systems, security, and code feedback.
 <p align="center">
   <a href="mailto:n1vdeepnain@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=3fb950" alt="Email"></a>
   <a href="https://x.com/CoconutBoy01"><img src="https://img.shields.io/badge/X-161b22?style=for-the-badge&logo=x&logoColor=3fb950" alt="X"></a>
+  <img src="https://img.shields.io/badge/Discord-__knerd__-161b22?style=for-the-badge&logo=discord&logoColor=3fb950&labelColor=161b22" alt="Discord: _knerd_" title="Discord: _knerd_">
 </p>
 
 <br>
