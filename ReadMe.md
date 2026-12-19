@@ -16,7 +16,9 @@ Currently exploring systems engineering, cybersecurity, performance optimization
 - Prefer documentation over 3-hour YouTube tutorials.
 - Firm believer that every problem can be solved with enough debugging. Eventually.
 
-
+<p align="center">
+  <img src="default-dance.svg" alt="ASCII default dance" width="540">
+</p>
 ### Current status
 
 ```text
