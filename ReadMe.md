@@ -20,16 +20,6 @@ Currently exploring systems engineering, cybersecurity, performance optimization
 
 `Linux` · `Systems Programming` · `Cybersecurity` · `C++` · `Performance Engineering` · `Local AI` · `Open Source`
 
-### My development environment
-
-| Category | Tools |
-| --- | --- |
-| OS | CachyOS |
-| Editor | Neovim (btw) |
-| Shell | zsh |
-| Terminal | WezTerm |
-| Languages | C++, Python, Dart |
-| AI | Ollama, ChromaDB |
 
 ### Current status
 
